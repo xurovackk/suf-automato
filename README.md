@@ -14,3 +14,5 @@
 - [Черновик презентации, PPTX](output/suffix-automaton.pptx)
 - [Версия с аниме-персонажами, PDF](output/pdf/suffix-automaton-anime.pdf)
 - [Версия с аниме-персонажами, PPTX](output/suffix-automaton-anime.pptx)
+
+Исходные изображения обложек: [обычная версия](assets/suffix-automaton-cover-illustration.png) и [версия с аниме-персонажами](assets/suffix-automaton-anime-cover-v2.png).
